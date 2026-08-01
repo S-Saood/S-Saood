@@ -10,7 +10,8 @@ Open to work opportunities
 - E-commerce App
 
 ## Portfolio
-https://saoodportfolio.netlify.app
+https://saooddev.netlify.app/
+
 
 ## Contact Me
 - Email: saoodsaiyed@gmail.com
