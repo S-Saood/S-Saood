@@ -9,8 +9,7 @@ Open to work opportunities
 ## Current Project
 - E-commerce App
 
-## Portfolio
-https://saooddev.netlify.app/
+
 
 
 ## Contact Me
