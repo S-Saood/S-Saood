@@ -4,10 +4,10 @@
 
 I enjoy building scalable web applications, backend systems, and AI-powered solutions. Passionate about solving problems, exploring emerging technologies, and continuously turning ideas into working products.
 
-- 💻 Building with: JavaScript, React.js, Node.js, Express.js, MongoDB & TypeScript.
-- 🤖 Exploring: Generative AI, LLMs, LangChain, LangGraph & AI Agents.
-- 🧠 Strengthening: Data Structures & Algorithms, Backend Engineering & System Design.
-🚀 Always curious: Learning new technologies, experimenting with tools, and building projects that solve real-world problems.
+- Building with: JavaScript, React.js, Node.js, Express.js, MongoDB & TypeScript.
+- Exploring: Generative AI, LLMs, LangChain, LangGraph & AI Agents.
+- Strengthening: Data Structures & Algorithms, Backend Engineering & System Design.
+Always curious: Learning new technologies, experimenting with tools, and building projects that solve real-world problems.
 
 ### Let's Connect:
 
