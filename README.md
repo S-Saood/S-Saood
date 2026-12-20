@@ -13,7 +13,19 @@ I build modern web applications, backend systems, and AI-powered solutions. I en
 
 ### 🤝 Let's Connect
 
-\<p align="left">   \<a href="[https://linkedin.com/in/saoodmian/](https://linkedin.com/in/saoodmian/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="48" height="48" alt="LinkedIn" />   \</a>   \&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp;   \<a href="[https://x.com/Mian1Saood](https://x.com/Mian1Saood)" target="\_blank">     \<img src="[https://img.icons8.com/fluency/48/twitterx.png](https://img.icons8.com/fluency/48/twitterx.png)" width="48" height="48" alt="X (Twitter)" />   \</a>   \&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp;   \<a href="[https://github.com/S-Saood](https://github.com/S-Saood)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="48" height="48" alt="GitHub" />   \</a> \</p>
+<p align="left">
+  <a href="https://linkedin.com/in/saoodmian/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/Mian1Saood">
+    <img src="https://img.icons8.com/fluency/48/twitterx.png" width="45" alt="X"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/S-Saood">
+    <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
