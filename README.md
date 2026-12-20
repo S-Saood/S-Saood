@@ -31,8 +31,25 @@ I build modern web applications, backend systems, and AI-powered solutions. I en
 
 ### 🛠️ Languages and Tools
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=js,ts,python,html,css,react,tailwind,nodejs,express,mongodb,git,github,docker,postman,vscode](https://skillicons.dev/icons?i=js,ts,python,html,css,react,tailwind,nodejs,express,mongodb,git,github,docker,postman,vscode)" /> \</p>
+**Languages**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css&perline=5" />
+</p>
 
+**Frontend Development**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,tailwind&perline=5" />
+</p>
+
+**Backend & Database**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=5" />
+</p>
+
+**Tools**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode&perline=5" />
+</p>
 ---
 
 ### 🤖 AI & Development
